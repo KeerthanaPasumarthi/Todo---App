@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ffeef8;
+}
+
+.container {
+  width: 70%;
+  margin: auto;
+  margin-top: 40px;
+}
+
+.title {
+  text-align: center;
+  color: #d63384;
+  margin-bottom: 30px;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.input-section input {
+  width: 350px;
+  padding: 12px;
+  border: 2px solid #ffc2d1;
+  border-radius: 25px;
+  outline: none;
+  font-size: 16px;
+}
+
+.input-section button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #c77dff;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.input-section button:hover {
+  background: #b15cff;
+}
+
+.todo-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.todo-card h3 {
+  margin-top: 0;
+  color: #444;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+.buttons button {
+  border: none;
+  padding: 10px 18px;
+  margin-right: 10px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.edit {
+  background: #52b788;
+}
+
+.delete {
+  background: #ef476f;
+}
+
+.view {
+  background: #4d96ff;
+}
+
+.edit:hover {
+  background: #40916c;
+}
+
+.delete:hover {
+  background: #d90429;
+}
+
+.view:hover {
+  background: #2563eb;
+}
